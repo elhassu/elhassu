@@ -24,6 +24,8 @@ Full-stack and product developer working across Web2 SaaS and Web3 infrastructur
 ### 📬 Find Me
 
 - **Website:** [keelan.vellazerafa.com](https://keelan.vellazerafa.com)
+- **Blog:** [keelan.vellazerafa.com/blogs](https://keelan.vellazerafa.com/blogs), on product, developer experience and building software
+- **Projects:** [keelan.vellazerafa.com/projects](https://keelan.vellazerafa.com/projects)
 - **LinkedIn:** [linkedin.com/in/keelan-vella](https://www.linkedin.com/in/keelan-vella/)
 
 ## Rankings
